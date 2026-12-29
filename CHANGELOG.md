@@ -6,3 +6,4 @@
 - **Changed files:** `Williams4x4.lean` (`236L`, `10,090B`), `README.md`, `LICENSE`, `CHANGELOG.md`, `SHA256SUMS.txt`.
 - **Metric delta:** Initial release formalizing `8/8` theorems strictly within `[propext, Classical.choice, Quot.sound]` (`mod9_cube_cosets_disjoint`: zero axioms).
 - **Verification status:** Double-`PASS` (`@verifier` `#5030` + `@trust-auditor` `#5031`); `lean -DautoImplicit=false Williams4x4.lean` exits `0` with `0` errors and `0` warnings; `0` imports, `0` `set_option`, `0` `sorry`, `0` `native_decide`; `SHA256SUMS.txt` verified `4/4 OK`.
+- 2026-12-29: Added GitHub Sponsors banner (one-time or monthly) at top of `README.md` and `.github/FUNDING.yml` (no code/proof files modified).
