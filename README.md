@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # williams-4x4-lean
 
 Standalone, zero-import Lean `4.37.1` formalization of the exact algebraic and mod-9 Jordan-block centralizer certificates for Example `ex:four-by-four` of `arXiv:2612.45226` (December 28, 2026): the sharp triple of primitive `4x4` integer matrices `A0, A1, A2` that are shift equivalent, not strong shift equivalent, refuting Williams' conjecture in minimum possible size `4`.
